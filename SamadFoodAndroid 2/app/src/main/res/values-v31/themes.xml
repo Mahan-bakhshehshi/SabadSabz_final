@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- اسپلش سیستم: هم‌رنگ اسپلش خودمان و بدون آیکون، تا دو اسپلش پشت‌سرهم دیده نشود -->
+    <style name="Theme.SamadFood" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/warm</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/warm</item>
+        <item name="android:windowSplashScreenBackground">@color/warm</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_empty</item>
+    </style>
+</resources>

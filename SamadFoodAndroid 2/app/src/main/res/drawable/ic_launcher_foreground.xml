@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- سبد سبز (لوگوی برنامه). مختصات اصلی تصویر با گروه زیر به مرکز آیکون منتقل شده است. -->
+    <group android:translateX="19.4" android:translateY="17.3" android:scaleX="0.058" android:scaleY="0.058">
+        <path android:fillColor="#1F8A3F"
+            android:pathData="M372,523L500,340Q520,317 548,320Q585,335 577,378L468,537L378,537Q368,532 372,523Z"/>
+        <path android:fillColor="#1F8A3F"
+            android:pathData="M828,523L700,340Q680,317 652,320Q615,335 623,378L732,537L822,537Q832,532 828,523Z"/>
+        <path android:fillColor="#1F8A3F"
+            android:pathData="M287,553L907,553A50,50 0 0 1 907,653L287,653A50,50 0 0 1 287,553Z"/>
+        <path android:fillColor="#1F8A3F"
+            android:pathData="M303,650L891,650L832,880C820,925 785,948 745,948L460,948C420,948 385,925 365,880Z"/>
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="58" android:strokeLineCap="round"
+            android:pathData="M448,688L479,833M599,688L599,832M751,688L720,833"/>
+        <path android:strokeColor="#1F8A3F" android:strokeWidth="38" android:strokeLineCap="round"
+            android:pathData="M937,367L907,462M1035,442L962,502M997,560L1068,566"/>
+    </group>
+</vector>
